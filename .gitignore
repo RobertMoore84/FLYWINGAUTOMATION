@@ -1,0 +1,30 @@
+# Python
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+.venv/
+venv/
+
+# IDE
+.idea/
+*.iml
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Data outputs
+ACCEPTED/
+REJECTED/
+*.csv
+*.tsv
+*.log
+
+# Models and caches (adjust if needed)
+models/cache/
+roi/cache/
+
+# Temporary images
+*_debug.png
+*_annotated.png
